@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Ông Mặt Trời Ló Rạng</title>
+
+    <style>
+      body {
+        margin: 0;
+        padding: 20px;
+        background: #111;
+        color: white;
+        font-family: Arial, sans-serif;
+        text-align: center;
+      }
+
+      .hero img {
+        width: 220px;
+        border-radius: 15px;
+        box-shadow: 0 0 20px purple;
+      }
+
+      h1 {
+        color: #c77dff;
+        margin-top: 15px;
+      }
+
+      .text {
+        max-width: 700px;
+        margin: auto;
+        line-height: 1.7;
+        color: #ddd;
+      }
+
+      .gallery {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        flex-wrap: wrap;
+        margin-top: 30px;
+      }
+
+      .card {
+        background: #1e1e1e;
+        padding: 15px;
+        border-radius: 15px;
+        width: 220px;
+        box-shadow: 0 0 15px rgba(128, 0, 255, 0.4);
+      }
+
+      .card img {
+        width: 100%;
+        height: 160px;
+        object-fit: cover;
+        border-radius: 10px;
+      }
+
+      audio {
+        margin-top: 20px;
+      }
+
+      .clock {
+        margin-top: 40px;
+        background: #1a1a1a;
+        padding: 20px;
+        border-radius: 15px;
+        display: inline-block;
+        box-shadow: 0 0 20px purple;
+      }
+
+      #time {
+        font-size: 40px;
+        color: #c77dff;
+        font-weight: bold;
+      }
+
+      #date {
+        margin-top: 10px;
+        color: #ddd;
+        font-size: 18px;
+      }
+
+      .moon {
+        width: 90px;
+        margin-top: 20px;
+        border-radius: 50%;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Ảnh chính -->
+    <div class="hero">
+      <img src="./img/mtroi.jpg" alt="mattroi" />
+      <h1>Ông Mặt Trời Ló Rạng</h1>
+    </div>
+
+    <!-- Nội dung -->
+    <div class="text">
+      <p>
+        Ta chạng vạng va chạm vào nhau khiến tình hình trở nên nghiêm trọng và
+        cuộc sống thì muôn màu muôn vẻ trước cuộc đời tẻ nhạt này đây.
+      </p>
+
+      <h3>Một hình ảnh mang lại nhiều cảm xúc</h3>
+    </div>
+
+    <!-- Bộ ảnh -->
+    <div class="gallery">
+      <div class="card">
+        <p>Hình O</p>
+        <img src="img/aaa.jpg" alt="aaa" />
+      </div>
+
+      <div class="card">
+        <p>Hình T</p>
+        <img src="img/bbbbba.jpg" alt="bbbbba" />
+      </div>
+
+      <div class="card">
+        <p>Hình TH</p>
+        <img src="img/cccccc.jpg" alt="cccccc" />
+      </div>
+    </div>
+
+    <h3>Ta chúc mừng hạnh phúc của nhau</h3>
+    <h4>#Hashtag Proximang</h4>
+
+    <!-- Nhạc -->
+    <h3>Một bản nhạc cất lên lời:</h3>
+
+    <audio controls autoplay loop>
+      <source src="music/baihatokm.mp3" type="audio/mpeg" />
+      Trình duyệt không hỗ trợ audio.
+    </audio>
+
+    <!-- Ảnh mặt trăng -->
+    <div>
+      <img src="img/mtrang.jpg" alt="mattrang" class="moon" />
+    </div>
+
+    <!-- Đồng hồ -->
+    <h1>Bây giờ là mấy giờ? ngày bao nhiêu</h1>
+
+    <div class="clock">
+      <div id="time">00:00:00</div>
+      <div id="date">Loading...</div>
+    </div>
+
+    <!-- JavaScript -->
+    <script>
+      function updateClock() {
+        const now = new Date();
+
+        const time = now.toLocaleTimeString("vi-VN");
+        const date = now.toLocaleDateString("vi-VN");
+
+        document.getElementById("time").innerHTML = time;
+        document.getElementById("date").innerHTML = date;
+      }
+
+      setInterval(updateClock, 1000);
+      updateClock();
+    </script>
+  </body>
+</html>

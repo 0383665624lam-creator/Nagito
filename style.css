@@ -1,0 +1,114 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: #111;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.clock {
+  background: #1e1e1e;
+  padding: 20px;
+  border-radius: 15px;
+  width: 250px;
+  margin: 20px auto;
+  box-shadow: 0 0 20px purple;
+}
+
+#time {
+  font-size: 40px;
+  color: #c77dff;
+  font-weight: bold;
+}
+
+#date {
+  margin-top: 10px;
+  color: #ddd;
+}
+
+.btn {
+  display: inline-block;
+  margin: 20px 0;
+  padding: 12px 20px;
+  background: purple;
+  color: white;
+  text-decoration: none;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+  background: #c77dff;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.img-card {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(128, 0, 255, 0.4);
+  transition: 0.4s;
+}
+
+.img-card:hover {
+  transform: scale(1.03);
+}
+
+.content {
+  margin-top: 40px;
+  line-height: 1.8;
+  color: #ddd;
+}
+
+audio {
+  margin-top: 20px;
+  width: 300px;
+}
+
+h2,
+h3,
+h4 {
+  color: #c77dff;
+}
+margin: 0;
+height: 100vh;
+
+/* Ảnh nền */
+background-image: url("img/traidat.jpg");
+
+/* Ảnh phủ toàn màn hình */
+background-size: cover;
+
+/* Căn giữa ảnh */
+background-position: center;
+
+/* Không lặp lại ảnh */
+background-repeat: no-repeat;
+
+/* Giữ cố định background */
+background-attachment: fixed;
+p,
+h2,
+h3,
+h1,
+h4,
+.time,
+.date {
+  color: chocolate;
+}
